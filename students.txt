@@ -1,0 +1,5 @@
+Name: ali, Registration: 45454
+Name: stutent.txt, Registration: 4545
+Name: ali.txt, Registration: 4545454578
+Name: ali, Registration: 789
+Name: huzaifa, Registration: 14069
